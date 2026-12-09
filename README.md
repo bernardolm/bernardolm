@@ -30,7 +30,7 @@ Mexo com computadores desde os anos 90 e programo desde os anos 2000. Nesse cami
 | [sensors-publisher-go](https://github.com/bernardolm/sensors-publisher-go) | Publica sensores de temperatura do Raspberry Pi em MQTT, PostgreSQL e InfluxDB, com buffer local em SQLite | Go, Docker |
 | [docker-dns](https://github.com/bernardolm/docker-dns) | Servidor DNS em container que acompanha os eventos do Docker | Go, Shell, Docker |
 | [octo-batch](https://github.com/bernardolm/octo-batch) | Assina todos os repositórios de um usuário ou organização pela API do GitHub, um estudo de goroutines e channels | Go |
-| [music-box-py](https://github.com/bernardolm/music-box-py) | Fixa no meu perfil um gist com os artistas que mais ouço no [last.fm](https://www.last.fm/user/bernardolm) | Python |
+| [music-box-py](https://github.com/bernardolm/music-box-py) | Fixa no meu perfil dois gists com os artistas e as músicas que mais ouço no Spotify | Python |
 | [awesome-stars](https://github.com/bernardolm/awesome-stars) | Lista com curadoria das minhas estrelas no GitHub | Markdown |
 | sukkiri-desk 🔒 | Um dock pragmático para macOS | Swift |
 | schema-check 🔒 | Coleta e correção de instrumentos de Terapia do Esquema para uma pesquisa de mestrado | Python, Docker |
