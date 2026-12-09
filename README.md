@@ -1,128 +1,57 @@
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?theme=dark&i=bash,docker,git,go,linux,mysql,php,postgres,py,rabbitmq,redis,regex" />
-</a>
+# Oi, eu sou o Bernardo 👋
 
----
-<!--
-<div style="float: left; clear: both; width: 100%">
-<img src="https://wakatime.com/share/@bernardolm/9c6e2026-64dd-4d46-ab67-b2418fde0719.svg" width="33%" />
-<img src="https://wakatime.com/share/@bernardolm/eebaef70-6b9a-419f-8ded-ba9319df5ae0.svg" width="33%" />
-<img src="https://wakatime.com/share/@bernardolm/befb5447-0866-409b-9617-e80b9666454b.svg" width="33%" />
-</div>
--->
+**Desenvolvedor no Rio de Janeiro** · *do it, do it right, do it better*
 
-<!--bernardolm/?-->
-![Summary](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bernardolm&theme=city_lights)
+Mexo com computadores desde os anos 90 e programo desde os anos 2000. Nesse caminho passei de aplicações desktop e web para serviços de backend, integrações, pipelines de dados e infraestrutura. Hoje escrevo principalmente **Go**, **Python** e **Shell**, e cuido da tecnologia na [@acao-da-cidadania](https://github.com/acao-da-cidadania).
 
-<!--bernardolm/github-readme-stats - GitHub Stats Card-->
-![GitHub Stats Card](https://bernardolm-github-readme-stats.vercel.app/api?card_width=700&count_private=true&hide_border=true&include_all_commits=true&show_icons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=city_lights&username=bernardolm)
+## O que eu construo
 
-<!--bernardolm/github-readme-streak-stats- ->
-![Streak](https://bernardolm-github-readme-streak-stats.vercel.app?user=bernardolm&theme=city_lights&hide_border=true)
--->
+- **Serviços de backend e APIs** em Go, com código simples e testável.
+- **Integrações e pipelines de dados**: conectores, importadores, extratores e processadores de arquivos que levam dados de um sistema a outro.
+- **Ferramentas de linha de comando e automação** para eliminar trabalho repetitivo, além de um ambiente de terminal multiplataforma.
+- **Infraestrutura e self-hosting** com Docker, Terraform e pipelines de CI.
+- **IoT e automação residencial** em Raspberry Pi, com MQTT, Home Assistant e Zigbee.
+- **Apps e plugins sob medida**, como um dock para macOS e um plugin para o OpenProject.
 
-<!--bernardolm/github-readme-stats - Top Languages Card-->
-![Top Languages Card](https://bernardolm-github-readme-stats.vercel.app/api/top-langs?card_width=700&hide_border=true&hide=css,html&langs_count=99&layout=compact&show_icons=true&theme=city_lights&username=bernardolm)
+## Stack
 
-<!--bernardolm/github-readme-stats - WakaTime Stats Card- ->
-![WakaTime Stats Card](https://bernardolm-github-readme-stats.vercel.app/api/wakatime?hide_border=true&layout=compact&show_icons=true&theme=city_lights&username=bernardolm)
--->
+| | |
+| :--- | :--- |
+| **Hoje** | <img src="https://skillicons.dev/icons?i=go,py,bash,swift,docker,git,linux,githubactions,terraform&theme=dark" /> |
+| **Dados e mensageria** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,rabbitmq,grafana&theme=dark" /> |
+| **Maker** | <img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" /> |
+| **Antes** | <img src="https://skillicons.dev/icons?i=cs,dotnet,php,java,rails,js,jquery,lua,sass,bootstrap,jenkins&theme=dark" /><br>e também Delphi, PL/SQL, AngularJS e Backbone.js |
 
----
+## Projetos pessoais
 
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C017%20hrs%2050%20mins-blue)
+| Projeto | O que faz | Stack |
+| :--- | :--- | :--- |
+| [dotfiles](https://github.com/bernardolm/dotfiles) | Um só ambiente de terminal para macOS, Windows (PowerShell + WSL), Ubuntu/Debian e Alpine | Shell, Python, Lua |
+| [sensors-publisher-go](https://github.com/bernardolm/sensors-publisher-go) | Publica sensores de temperatura do Raspberry Pi em MQTT, PostgreSQL e InfluxDB, com buffer local em SQLite | Go, Docker |
+| [docker-dns](https://github.com/bernardolm/docker-dns) | Servidor DNS em container que acompanha os eventos do Docker | Go, Shell, Docker |
+| [octo-batch](https://github.com/bernardolm/octo-batch) | Assina todos os repositórios de um usuário ou organização pela API do GitHub, um estudo de goroutines e channels | Go |
+| [music-box-py](https://github.com/bernardolm/music-box-py) | Fixa no meu perfil um gist com os artistas que mais ouço no [last.fm](https://www.last.fm/user/bernardolm) | Python |
+| [awesome-stars](https://github.com/bernardolm/awesome-stars) | Lista com curadoria das minhas estrelas no GitHub | Markdown |
+| sukkiri-desk 🔒 | Um dock pragmático para macOS | Swift |
+| schema-check 🔒 | Coleta e correção de instrumentos de Terapia do Esquema para uma pesquisa de mestrado | Python, Docker |
+| openproject-plugin-mind-map 🔒 | Plugin do OpenProject que mostra e edita as relações entre tarefas como um mapa mental | Ruby, JavaScript |
+| docker-services 🔒 | Meus serviços self-hosted, cada um numa stack Docker Compose | Docker, Shell, Python |
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue)
+🔒 repositório privado
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.3%20million%20lines%20of%20code-blue)
+## No GitHub
 
-**🐱 My GitHub Data** 
+<img src="metrics/github.svg" width="49%" align="top" /> <img src="metrics/languages.svg" width="49%" align="top" />
 
-> 📦 18.7 kB Used in GitHub's Storage 
- > 
-> 💼 Opted to Hire
- > 
-> 📜 36 Public Repositories 
- > 
-> 🔑 4 Private Repositories 
- > 
-**I'm an Early 🐤** 
+## Tempo de código
 
-```text
-🌞 Morning                296 commits         ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   06.99 % 
-🌆 Daytime                2224 commits        ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   52.49 % 
-🌃 Evening                1374 commits        ⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   32.43 % 
-🌙 Night                  343 commits         ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   08.10 % 
-```
-📅 **I'm Most Productive on Wednesday** 
+[![WakaTime, tempo total](https://wakatime.com/badge/user/186868b7-2443-4b6b-ae40-3d29d342e88e.svg)](https://wakatime.com/@bernardolm)
 
-```text
-Monday                   712 commits         ⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   16.80 % 
-Tuesday                  726 commits         ⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   17.13 % 
-Wednesday                1015 commits        ⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   23.96 % 
-Thursday                 595 commits         ⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   14.04 % 
-Friday                   595 commits         ⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   14.04 % 
-Saturday                 361 commits         ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   08.52 % 
-Sunday                   233 commits         ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   05.50 % 
-```
+<img src="metrics/wakatime.svg" width="49%" />
 
+## Onde mais me encontrar
 
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: America/Sao_Paulo
-
-💬 Programming Languages: 
-sh                       10 hrs 10 mins      ⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   31.88 % 
-Other                    8 hrs 16 mins       ⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   25.92 % 
-Go                       5 hrs 44 mins       ⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   18.02 % 
-Python                   2 hrs 22 mins       ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   07.44 % 
-Bash                     2 hrs 15 mins       ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   07.06 % 
-
-🔥 Editors: 
-VS Code                  15 hrs 3 mins       ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   47.20 % 
-Zsh                      9 hrs 57 mins       ⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   31.22 % 
-Chrome                   6 hrs 53 mins       ⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   21.58 % 
-
-🐱‍💻 Projects: 
-marketing-service        17 hrs 10 mins      ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   53.84 % 
-portal                   6 hrs 9 mins        ⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   19.30 % 
-cloud                    2 hrs 49 mins       ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   08.86 % 
-dotfiles                 2 hrs 11 mins       ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   06.88 % 
-databases                1 hr 9 mins         ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   03.62 % 
-
-💻 Operating System: 
-WSL                      25 hrs 1 min        ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀   78.42 % 
-Windows                  6 hrs 53 mins       ⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   21.58 % 
-```
-
-**I Mostly Code in Go** 
-
-```text
-Go                       14 repos            ⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   30.43 % 
-Python                   8 repos             ⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   17.39 % 
-Shell                    5 repos             ⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   10.87 % 
-JavaScript               5 repos             ⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   10.87 % 
-TypeScript               1 repo              ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.17 % 
-```
-
-
-
-
- Last Updated on 2025-09-09 18:47:25 UTC
-<!--END_SECTION:waka-->
- 
----
-
-![followers](https://img.shields.io/github/followers/bernardolm?style=for-the-badge&label=GitHub%20followers)
-
-![stars](https://img.shields.io/github/stars/bernardolm?style=for-the-badge&label=GitHub%20User's%20stars)
-
-[![linkedin](https://img.shields.io/static/v1?logo=linkedin&label=LinkedIn&message=bernardolm&color=0A66C2&style=for-the-badge)](https://www.linkedin.com/in/bernardolm)
-
-[![last.fm](https://img.shields.io/static/v1?logo=lastdotfm&label=last.fm&message=bernardolm&color=D51007&style=for-the-badge)](https://www.last.fm/user/bernardolm)
-
-[![spotify](https://img.shields.io/static/v1?logo=spotify&label=spotify&message=bernardolou&color=1ED760&style=for-the-badge)](https://open.spotify.com/user/bernardolou)
-
-[![awesome-stars](https://img.shields.io/static/v1?logo=awesomelists&label=My%20awesome%20stars&message=⭐⭐⭐&color=FC60A8&style=for-the-badge)](https://github.com/bernardolm/awesome-stars)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-bernardolm-0A66C2?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/bernardolm)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-bernardo--loureiro-F58025?logo=stackoverflow&logoColor=white&style=for-the-badge)](https://stackoverflow.com/users/1154894/bernardo-loureiro)
+[![last.fm](https://img.shields.io/badge/last.fm-bernardolm-D51007?logo=lastdotfm&style=for-the-badge)](https://www.last.fm/user/bernardolm)
+[![Spotify](https://img.shields.io/badge/Spotify-bernardolou-1ED760?logo=spotify&logoColor=white&style=for-the-badge)](https://open.spotify.com/user/bernardolou)
