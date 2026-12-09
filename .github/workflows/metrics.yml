@@ -1,0 +1,83 @@
+name: Métricas
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # diário, 03:00 em America/Sao_Paulo
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: metrics
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    name: Atualizar métricas do perfil
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Visão geral do GitHub
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GH_TOKEN }}
+          output_action: none
+          filename: metrics/github.svg
+          config_timezone: America/Sao_Paulo
+          base: header, activity, community, repositories
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_lines: yes
+          plugin_lines_sections: base
+
+      - name: Linguagens e hábitos
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GH_TOKEN }}
+          output_action: none
+          filename: metrics/languages.svg
+          config_timezone: America/Sao_Paulo
+          base: ""
+          plugin_languages: yes
+          plugin_languages_sections: most-used, recently-used
+          plugin_languages_details: percentage
+          plugin_languages_ignored: html, css
+          plugin_languages_limit: 8
+          plugin_habits: yes
+          plugin_habits_facts: no
+          plugin_habits_charts: yes
+          plugin_habits_days: 30
+
+      - name: WakaTime
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GH_TOKEN }}
+          output_action: none
+          filename: metrics/wakatime.svg
+          config_timezone: America/Sao_Paulo
+          base: ""
+          plugin_wakatime: yes
+          plugin_wakatime_token: ${{ secrets.WAKATIME_API_KEY }}
+          plugin_wakatime_days: 30
+          plugin_wakatime_sections: time, languages-graphs, editors-graphs, os-graphs
+          plugin_wakatime_limit: 5
+
+      - name: Commitar as imagens
+        run: |
+          mkdir -p metrics
+          cp /metrics_renders/metrics/*.svg metrics/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metrics
+          git diff --cached --quiet || git commit -m "chore(metrics): atualiza métricas do perfil"
+          git push
+
+      - name: Manter o agendamento ativo
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X PUT "repos/${{ github.repository }}/actions/workflows/metrics.yml/enable"
