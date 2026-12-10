@@ -39,13 +39,19 @@ Mexo com computadores desde os anos 90 e programo desde os anos 2000. Nesse cami
 
 ## No GitHub
 
-<img src="metrics/github.svg" width="49%" align="top" /> <img src="metrics/languages.svg" width="49%" align="top" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="metrics/github-dark.svg">
+  <img src="metrics/github-light.svg" width="100%" alt="Atividade no GitHub: anos na plataforma, contribuições, linhas adicionadas, repositórios, seguidores, contribuições por ano e linguagens">
+</picture>
 
 ## Tempo de código
 
-[![WakaTime, tempo total](https://wakatime.com/badge/user/186868b7-2443-4b6b-ae40-3d29d342e88e.svg)](https://wakatime.com/@bernardolm)
+Medido pelo [WakaTime](https://wakatime.com/@bernardolm) no editor e no terminal.
 
-<img src="metrics/wakatime.svg" width="49%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="metrics/wakatime-dark.svg">
+  <img src="metrics/wakatime-light.svg" width="100%" alt="Tempo de código no WakaTime: total, últimos 30 dias, média diária, linguagens, editores e sistemas operacionais">
+</picture>
 
 ## Onde mais me encontrar
 
