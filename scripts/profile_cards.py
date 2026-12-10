@@ -251,6 +251,18 @@ def collect_wakatime(token: str) -> dict:
 # ------------------------------------------------------------------ desenho
 
 
+def readable_color(color: str, theme: dict) -> str:
+    """Clareia cores muito escuras no tema escuro, para não sumirem no fundo."""
+    if theme is not THEMES["dark"]:
+        return color
+    red, green, blue = (int(color[i:i + 2], 16) for i in (1, 3, 5))
+    luminance = (0.2126 * red + 0.7152 * green + 0.0722 * blue) / 255
+    if luminance >= 0.25:
+        return color
+    red, green, blue = (round(c + (255 - c) * 0.45) for c in (red, green, blue))
+    return f"#{red:02x}{green:02x}{blue:02x}"
+
+
 def text(x, y, content, *, size=12, color, weight=400, anchor="start"):
     return (
         f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" font-weight="{weight}" '
@@ -260,7 +272,7 @@ def text(x, y, content, *, size=12, color, weight=400, anchor="start"):
 
 def updated_at(y, theme):
     today = datetime.now(timezone.utc).strftime("%d/%m/%Y")
-    return text(WIDTH, y, f"atualizado em {today}", size=10, color=theme["muted"], anchor="end")
+    return text(WIDTH, y, f"atualizado em {today}", size=12, color=theme["muted"], anchor="end")
 
 
 def svg_document(height: int, body: list, title: str) -> str:
@@ -273,8 +285,8 @@ def svg_document(height: int, body: list, title: str) -> str:
 
 def section_title(y, label, theme):
     return [
-        text(0, y, label.upper(), size=11, color=theme["muted"], weight=600),
-        f'<line x1="0" y1="{y + 8}" x2="{WIDTH}" y2="{y + 8}" stroke="{theme["border"]}" stroke-width="1"/>',
+        text(0, y, label.upper(), size=13, color=theme["muted"], weight=600),
+        f'<line x1="0" y1="{y + 10}" x2="{WIDTH}" y2="{y + 10}" stroke="{theme["border"]}" stroke-width="1"/>',
     ]
 
 
@@ -285,11 +297,11 @@ def stat_tiles(y, tiles, theme):
     for index, (value, label) in enumerate(tiles):
         x = index * (width + gap)
         body.append(
-            f'<rect x="{x:.1f}" y="{y}" width="{width:.1f}" height="78" rx="8" '
+            f'<rect x="{x:.1f}" y="{y}" width="{width:.1f}" height="90" rx="10" '
             f'fill="none" stroke="{theme["border"]}"/>'
         )
-        body.append(text(x + 14, y + 36, value, size=24, color=theme["text"], weight=600))
-        body.append(text(x + 14, y + 60, label, size=12, color=theme["muted"]))
+        body.append(text(x + 14, y + 42, value, size=30, color=theme["text"], weight=600))
+        body.append(text(x + 14, y + 70, label, size=13, color=theme["muted"]))
     return body
 
 
@@ -299,8 +311,8 @@ def bar_chart(y, height, series, theme):
     gap = 6
     bar_width = (WIDTH - gap * (count - 1)) / count
     peak = max((value for _, value in series), default=0) or 1
-    chart_top = y + 16
-    chart_bottom = y + height - 20
+    chart_top = y + 20
+    chart_bottom = y + height - 24
     for index, (label, value) in enumerate(series):
         x = index * (bar_width + gap)
         bar_height = max(2, (chart_bottom - chart_top) * math.sqrt(value / peak)) if value else 2
@@ -311,19 +323,19 @@ def bar_chart(y, height, series, theme):
         )
         if value:
             body.append(
-                text(x + bar_width / 2, chart_bottom - bar_height - 5, fmt_compact(value),
-                     size=10, color=theme["muted"], anchor="middle")
+                text(x + bar_width / 2, chart_bottom - bar_height - 6, fmt_compact(value),
+                     size=12, color=theme["muted"], anchor="middle")
             )
-        body.append(text(x + bar_width / 2, y + height - 4, label, size=10, color=theme["muted"], anchor="middle"))
+        body.append(text(x + bar_width / 2, y + height - 2, label, size=12, color=theme["muted"], anchor="middle"))
     return body
 
 
 def stacked_bar(y, items, theme):
-    body = [f'<clipPath id="stack"><rect x="0" y="{y}" width="{WIDTH}" height="10" rx="5"/></clipPath>']
+    body = [f'<clipPath id="stack"><rect x="0" y="{y}" width="{WIDTH}" height="12" rx="6"/></clipPath>']
     x = 0
     for _, percent, color in items:
         width = WIDTH * percent / 100
-        body.append(f'<rect clip-path="url(#stack)" x="{x:.1f}" y="{y}" width="{width:.1f}" height="10" fill="{color}"/>')
+        body.append(f'<rect clip-path="url(#stack)" x="{x:.1f}" y="{y}" width="{width:.1f}" height="12" fill="{color}"/>')
         x += width
     return body
 
@@ -333,22 +345,22 @@ def legend(y, items, theme, columns=4):
     column_width = WIDTH / columns
     for index, (name, percent, color) in enumerate(items):
         x = (index % columns) * column_width
-        row_y = y + (index // columns) * 24
-        body.append(f'<circle cx="{x + 5}" cy="{row_y - 4}" r="5" fill="{color}"/>')
-        body.append(text(x + 16, row_y, name, size=12, color=theme["text"], weight=500))
-        body.append(text(x + column_width - 16, row_y, fmt_percent(percent), size=12, color=theme["muted"], anchor="end"))
+        row_y = y + (index // columns) * 30
+        body.append(f'<circle cx="{x + 6}" cy="{row_y - 5}" r="6" fill="{color}"/>')
+        body.append(text(x + 20, row_y, name, size=15, color=theme["text"], weight=500))
+        body.append(text(x + column_width - 20, row_y, fmt_percent(percent), size=14, color=theme["muted"], anchor="end"))
     return body
 
 
 def ranked_bars(x, y, width, items, theme):
     body = []
     for index, (name, percent, seconds) in enumerate(items):
-        row_y = y + index * 34
-        body.append(text(x, row_y, name, size=12, color=theme["text"], weight=500))
-        body.append(text(x + width, row_y, fmt_hours(seconds), size=11, color=theme["muted"], anchor="end"))
-        body.append(f'<rect x="{x}" y="{row_y + 7}" width="{width}" height="6" rx="3" fill="{theme["track"]}"/>')
+        row_y = y + index * 40
+        body.append(text(x, row_y, name, size=15, color=theme["text"], weight=500))
+        body.append(text(x + width, row_y, fmt_hours(seconds), size=14, color=theme["muted"], anchor="end"))
+        body.append(f'<rect x="{x}" y="{row_y + 9}" width="{width}" height="8" rx="4" fill="{theme["track"]}"/>')
         body.append(
-            f'<rect x="{x}" y="{row_y + 7}" width="{max(3, width * percent / 100):.1f}" height="6" rx="3" '
+            f'<rect x="{x}" y="{row_y + 9}" width="{max(4, width * percent / 100):.1f}" height="8" rx="4" '
             f'fill="{theme["accent"]}"/>'
         )
     return body
@@ -358,7 +370,11 @@ def render_github(data: dict, theme: dict) -> str:
     total_size = sum(entry["size"] for entry in data["languages"].values()) or 1
     ranked = sorted(data["languages"].items(), key=lambda item: item[1]["size"], reverse=True)[:8]
     languages = [
-        (name, entry["size"] * 100 / total_size, entry["color"] or FALLBACK_COLORS[index % len(FALLBACK_COLORS)])
+        (
+            name,
+            entry["size"] * 100 / total_size,
+            readable_color(entry["color"] or FALLBACK_COLORS[index % len(FALLBACK_COLORS)], theme),
+        )
         for index, (name, entry) in enumerate(ranked)
     ]
 
@@ -374,16 +390,16 @@ def render_github(data: dict, theme: dict) -> str:
         theme,
     )
 
-    y = 116
+    y = 134
     body += section_title(y, "Contribuições por ano", theme)
-    body += bar_chart(y + 18, 170, [(f"’{year % 100:02d}", total) for year, total in data["contributions_by_year"]], theme)
+    body += bar_chart(y + 20, 200, [(f"’{year % 100:02d}", total) for year, total in data["contributions_by_year"]], theme)
 
-    y += 18 + 170 + 36
+    y += 20 + 200 + 44
     body += section_title(y, "Linguagens nos meus repositórios", theme)
-    body += stacked_bar(y + 24, languages, theme)
-    body += legend(y + 62, languages, theme)
+    body += stacked_bar(y + 28, languages, theme)
+    body += legend(y + 72, languages, theme)
 
-    y += 62 + ((len(languages) - 1) // 4) * 24 + 30
+    y += 72 + ((len(languages) - 1) // 4) * 30 + 34
     body.append(updated_at(y, theme))
     return svg_document(y + 6, body, "Atividade de Bernardo Loureiro no GitHub")
 
@@ -399,7 +415,7 @@ def render_wakatime(data: dict, theme: dict) -> str:
         theme,
     )
 
-    y = 116
+    y = 134
     gap = 32
     column_width = (WIDTH - gap * 2) / 3
     columns = [
@@ -409,15 +425,15 @@ def render_wakatime(data: dict, theme: dict) -> str:
     ]
     for index, (label, items) in enumerate(columns):
         x = index * (column_width + gap)
-        body.append(text(x, y, label.upper(), size=11, color=theme["muted"], weight=600))
+        body.append(text(x, y, label.upper(), size=13, color=theme["muted"], weight=600))
         body.append(
-            f'<line x1="{x:.1f}" y1="{y + 8}" x2="{x + column_width:.1f}" y2="{y + 8}" '
+            f'<line x1="{x:.1f}" y1="{y + 10}" x2="{x + column_width:.1f}" y2="{y + 10}" '
             f'stroke="{theme["border"]}" stroke-width="1"/>'
         )
-        body += ranked_bars(round(x, 1), y + 32, round(column_width, 1), items, theme)
+        body += ranked_bars(round(x, 1), y + 38, round(column_width, 1), items, theme)
 
     rows = max(len(items) for _, items in columns) or 1
-    y += 32 + (rows - 1) * 34 + 40
+    y += 38 + (rows - 1) * 40 + 46
     body.append(updated_at(y, theme))
     return svg_document(y + 6, body, "Tempo de código de Bernardo Loureiro no WakaTime (últimos 30 dias)")
 
