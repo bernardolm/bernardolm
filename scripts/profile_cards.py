@@ -14,6 +14,7 @@ from urllib.request import Request, urlopen
 import json
 import math
 import os
+import re
 import time
 
 GITHUB_API = "https://api.github.com"
@@ -111,6 +112,19 @@ def github_rest(token: str, path: str, retries: int = 6):
     return None
 
 
+def public_contributions(login: str, year: int):
+    """Total de contribuições do ano como o perfil público mostra, incluindo as privadas."""
+    url = f"https://github.com/users/{login}/contributions?from={year}-01-01&to={year}-12-31"
+    request = Request(url, headers={"User-Agent": "bernardolm-profile-cards", "X-Requested-With": "XMLHttpRequest"})
+    try:
+        with urlopen(request, timeout=60) as response:
+            page = response.read().decode()
+    except (HTTPError, OSError):
+        return None
+    match = re.search(r"([\d,]+)\s+contributions?\s+in\s+" + str(year), page)
+    return int(match.group(1).replace(",", "")) if match else None
+
+
 REPOSITORIES_QUERY = """
 query($login: String!, $cursor: String) {
   user(login: $login) {
@@ -188,7 +202,10 @@ def collect_github(token: str, login: str) -> dict:
                 "to": f"{year}-12-31T23:59:59Z",
             },
         )["user"]["contributionsCollection"]
-        years.append((year, collection["contributionCalendar"]["totalContributions"]))
+        public_total = public_contributions(login, year)
+        if public_total is None:
+            public_total = collection["contributionCalendar"]["totalContributions"]
+        years.append((year, public_total))
         totals["commits"] += collection["totalCommitContributions"]
         totals["pull_requests"] += collection["totalPullRequestContributions"]
         totals["reviews"] += collection["totalPullRequestReviewContributions"]
