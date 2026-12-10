@@ -32,12 +32,10 @@ Mexo com computadores desde os anos 90 e programo desde os anos 2000. Nesse cami
 | [octo-batch](https://github.com/bernardolm/octo-batch) | Assina todos os repositórios de um usuário ou organização pela API do GitHub, um estudo de goroutines e channels | Go |
 | [music-box-py](https://github.com/bernardolm/music-box-py) | Fixa no meu perfil dois gists com os artistas e as músicas que mais ouço no Spotify | Python |
 | [awesome-stars](https://github.com/bernardolm/awesome-stars) | Lista com curadoria das minhas estrelas no GitHub | Markdown |
-| sukkiri-desk 🔒 | Um dock pragmático para macOS | Swift |
-| schema-check 🔒 | Coleta e correção de instrumentos de Terapia do Esquema para uma pesquisa de mestrado | Python, Docker |
-| openproject-plugin-mind-map 🔒 | Plugin do OpenProject que mostra e edita as relações entre tarefas como um mapa mental | Ruby, JavaScript |
-| docker-services 🔒 | Meus serviços self-hosted, cada um numa stack Docker Compose | Docker, Shell, Python |
-
-🔒 repositório privado
+| [sukkiri-desk](https://github.com/bernardolm/sukkiri-desk) | Um dock pragmático para macOS | Swift |
+| [schema-check](https://github.com/bernardolm/schema-check) | Coleta e correção de instrumentos de Terapia do Esquema para uma pesquisa de mestrado | Python, Docker |
+| [openproject-plugin-mind-map](https://github.com/bernardolm/openproject-plugin-mind-map) | Plugin do OpenProject que mostra e edita as relações entre tarefas como um mapa mental | Ruby, JavaScript |
+| [docker-services](https://github.com/bernardolm/docker-services) | Meus serviços self-hosted, cada um numa stack Docker Compose | Docker, Shell, Python |
 
 ## No GitHub
 
