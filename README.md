@@ -6,7 +6,7 @@ Mexo com computadores desde os anos 90 e programo desde os anos 2000. Nesse cami
 
 ## O que eu construo
 
-- **Serviços de backend e APIs** em Go, com código simples e testável.
+- **Serviços de backend e APIs**, com código simples e testável.
 - **Integrações e pipelines de dados**: conectores, importadores, extratores e processadores de arquivos que levam dados de um sistema a outro.
 - **Ferramentas de linha de comando e automação** para eliminar trabalho repetitivo, além de um ambiente de terminal multiplataforma.
 - **Infraestrutura e self-hosting** com Docker, Terraform e pipelines de CI.
@@ -15,12 +15,24 @@ Mexo com computadores desde os anos 90 e programo desde os anos 2000. Nesse cami
 
 ## Stack
 
-| | |
-| :--- | :--- |
-| **Hoje** | <img src="https://skillicons.dev/icons?i=go,py,bash,swift,docker,git,linux,githubactions,terraform&theme=dark" /> |
-| **Dados e mensageria** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,rabbitmq,grafana&theme=dark" /> |
-| **Maker** | <img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" /> |
-| **Antes** | <img src="https://skillicons.dev/icons?i=cs,dotnet,php,java,rails,js,jquery,lua,sass,bootstrap,jenkins&theme=dark" /><br>e também Delphi, PL/SQL, AngularJS e Backbone.js |
+<table>
+  <tr>
+    <td><b>Hoje</b></td>
+    <td><a href="https://go.dev" title="Go"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="40" alt="Go" /></a> <a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="40" alt="Python" /></a> <a href="https://www.gnu.org/software/bash/" title="Bash"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="40" alt="Bash" /></a> <a href="https://www.swift.org" title="Swift"><img src="https://skillicons.dev/icons?i=swift&theme=dark" width="40" alt="Swift" /></a> <a href="https://www.docker.com" title="Docker"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="40" alt="Docker" /></a> <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" alt="Git" /></a> <a href="https://www.kernel.org" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="40" alt="Linux" /></a> <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="40" alt="GitHub Actions" /></a> <a href="https://developer.hashicorp.com/terraform" title="Terraform"><img src="https://skillicons.dev/icons?i=terraform&theme=dark" width="40" alt="Terraform" /></a><br><sub><a href="https://go.dev">Go</a> · <a href="https://www.python.org">Python</a> · <a href="https://www.gnu.org/software/bash/">Bash</a> · <a href="https://www.swift.org">Swift</a> · <a href="https://www.docker.com">Docker</a> · <a href="https://git-scm.com">Git</a> · <a href="https://www.kernel.org">Linux</a> · <a href="https://github.com/features/actions">GitHub Actions</a> · <a href="https://developer.hashicorp.com/terraform">Terraform</a></sub></td>
+  </tr>
+  <tr>
+    <td><b>Dados e mensageria</b></td>
+    <td><a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="40" alt="PostgreSQL" /></a> <a href="https://www.mysql.com" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="40" alt="MySQL" /></a> <a href="https://sqlite.org" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="40" alt="SQLite" /></a> <a href="https://www.mongodb.com" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="40" alt="MongoDB" /></a> <a href="https://redis.io" title="Redis"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="40" alt="Redis" /></a> <a href="https://www.rabbitmq.com" title="RabbitMQ"><img src="https://skillicons.dev/icons?i=rabbitmq&theme=dark" width="40" alt="RabbitMQ" /></a> <a href="https://grafana.com" title="Grafana"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="40" alt="Grafana" /></a><br><sub><a href="https://www.postgresql.org">PostgreSQL</a> · <a href="https://www.mysql.com">MySQL</a> · <a href="https://sqlite.org">SQLite</a> · <a href="https://www.mongodb.com">MongoDB</a> · <a href="https://redis.io">Redis</a> · <a href="https://www.rabbitmq.com">RabbitMQ</a> · <a href="https://grafana.com">Grafana</a></sub></td>
+  </tr>
+  <tr>
+    <td><b>Maker</b></td>
+    <td><a href="https://www.raspberrypi.com" title="Raspberry Pi"><img src="https://skillicons.dev/icons?i=raspberrypi&theme=dark" width="40" alt="Raspberry Pi" /></a> <a href="https://www.arduino.cc" title="Arduino"><img src="https://skillicons.dev/icons?i=arduino&theme=dark" width="40" alt="Arduino" /></a><br><sub><a href="https://www.raspberrypi.com">Raspberry Pi</a> · <a href="https://www.arduino.cc">Arduino</a></sub></td>
+  </tr>
+  <tr>
+    <td><b>Antes</b></td>
+    <td><a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="40" alt="C#" /></a> <a href="https://dotnet.microsoft.com" title=".NET"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="40" alt=".NET" /></a> <a href="https://www.php.net" title="PHP"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="40" alt="PHP" /></a> <a href="https://dev.java" title="Java"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="40" alt="Java" /></a> <a href="https://rubyonrails.org" title="Ruby on Rails"><img src="https://skillicons.dev/icons?i=rails&theme=dark" width="40" alt="Ruby on Rails" /></a> <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="40" alt="JavaScript" /></a> <a href="https://jquery.com" title="jQuery"><img src="https://skillicons.dev/icons?i=jquery&theme=dark" width="40" alt="jQuery" /></a> <a href="https://www.lua.org" title="Lua"><img src="https://skillicons.dev/icons?i=lua&theme=dark" width="40" alt="Lua" /></a> <a href="https://sass-lang.com" title="Sass"><img src="https://skillicons.dev/icons?i=sass&theme=dark" width="40" alt="Sass" /></a> <a href="https://getbootstrap.com" title="Bootstrap"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="40" alt="Bootstrap" /></a> <a href="https://www.jenkins.io" title="Jenkins"><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="40" alt="Jenkins" /></a><br><sub><a href="https://learn.microsoft.com/dotnet/csharp/">C#</a> · <a href="https://dotnet.microsoft.com">.NET</a> · <a href="https://www.php.net">PHP</a> · <a href="https://dev.java">Java</a> · <a href="https://rubyonrails.org">Ruby on Rails</a> · <a href="https://developer.mozilla.org/docs/Web/JavaScript">JavaScript</a> · <a href="https://jquery.com">jQuery</a> · <a href="https://www.lua.org">Lua</a> · <a href="https://sass-lang.com">Sass</a> · <a href="https://getbootstrap.com">Bootstrap</a> · <a href="https://www.jenkins.io">Jenkins</a> · <a href="https://www.embarcadero.com/products/delphi">Delphi</a> · <a href="https://www.oracle.com/database/technologies/appdev/plsql.html">PL/SQL</a> · <a href="https://angularjs.org">AngularJS</a> · <a href="https://backbonejs.org">Backbone.js</a></sub></td>
+  </tr>
+</table>
 
 ## Projetos pessoais
 
