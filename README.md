@@ -11,7 +11,6 @@ Mexo com computadores desde os anos 90 e programo desde os anos 2000. Nesse cami
 - **Ferramentas de linha de comando e automação** para eliminar trabalho repetitivo, além de um ambiente de terminal multiplataforma.
 - **Infraestrutura e self-hosting** com Docker, Terraform e pipelines de CI.
 - **IoT e automação residencial** em Raspberry Pi, com MQTT, Home Assistant e Zigbee.
-- **Apps e plugins sob medida**, como um dock para macOS e um plugin para o OpenProject.
 
 ## Stack
 
